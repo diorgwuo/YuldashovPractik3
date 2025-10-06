@@ -1,4 +1,4 @@
-package com.example.practike3
+package ru.dekabrsky.rfl
 
 import org.junit.Test
 

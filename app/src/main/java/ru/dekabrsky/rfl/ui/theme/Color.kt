@@ -1,4 +1,4 @@
-package com.example.practike3.ui.theme
+package ru.dekabrsky.rfl.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

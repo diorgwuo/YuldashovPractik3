@@ -19,5 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Practike3"
+rootProject.name = "RFL"
 include(":app")
+include(":repospractice")
