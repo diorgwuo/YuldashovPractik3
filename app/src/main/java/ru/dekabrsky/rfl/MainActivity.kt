@@ -1,4 +1,4 @@
-package com.example.practike3
+package ru.dekabrsky.rfl
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,37 +11,17 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.practike3.ui.theme.Practike3Theme
+import ru.dekabrsky.rfl.ui.theme.RFLTheme
+import ru.dekabrsky.rfl.repos.presentation.RootNav
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            Practike3Theme {
-                Scaffold( modifier = Modifier.fillMaxSize() ) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+            RFLTheme {
+                RootNav()
             }
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    Practike3Theme {
-        Greeting("Android")
     }
 }
